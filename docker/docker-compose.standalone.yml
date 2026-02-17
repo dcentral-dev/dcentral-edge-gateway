@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  dcentral-edge-gateway:
+    build: ..
+    image: dcentral-edge-gateway:latest
+    container_name: dcentral-edge-gateway-standalone
+    ports:
+      - "8080:8080"
+    environment:
+      - LOG_LEVEL=info
+    # Add lab-specific configuration
